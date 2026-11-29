@@ -2,22 +2,6 @@
   "id": "simonw",
   "stars": [
     {
-      "repo": "dbreunig/nesformer",
-      "url": "https://github.com/dbreunig/nesformer",
-      "description": "An NES CPU compiled into the weights of a stock Qwen3.5 model",
-      "language": "Python",
-      "stargazersCount": 198,
-      "starredBy": "simonw",
-      "starredAt": "2026-10-30T18:06:51Z",
-      "highlights": "",
-      "worthReading": "",
-      "topics": [],
-      "tags": [],
-      "score": 0,
-      "scoreReason": "",
-      "type": "github"
-    },
-    {
       "repo": "arjaythedev/twelve-dollar-server-challenge",
       "url": "https://github.com/arjaythedev/twelve-dollar-server-challenge",
       "description": "Implement one small API on SQLite in any language; we benchmark it on a $12 server (1 vCPU, 2 GB)",
@@ -466,6 +450,24 @@
       "likeCount": 61,
       "replyCount": 6,
       "repostCount": 7,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3fb6fqfrk2y",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3fb6fqfrk2y",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/28/...\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through generated code",
+      "createdAt": "2026-11-28T17:48:27.958Z",
+      "likeCount": 136,
+      "replyCount": 12,
+      "repostCount": 14,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1153,12 +1155,21 @@
       "highlights": "",
       "worthReading": "",
       "type": "blog"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "author": "Simon Willison",
+      "publishedAt": "2026-11-28T17:45:40+00:00",
+      "summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a...",
+      "highlights": "",
+      "worthReading": "",
+      "type": "blog"
     }
   ],
   "dailyCounts": [
     1,
     1,
-    1,
     2,
     1,
     1,
@@ -1185,6 +1196,7 @@
     0,
     0,
     0,
+    1,
     0
   ],
   "interestSummary": ""
