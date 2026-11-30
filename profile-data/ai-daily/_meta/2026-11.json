@@ -1129,5 +1129,44 @@
         "engineering": 31
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T09:32:57.741Z",
+    "durationMs": 53379,
+    "sources": {
+      "rss": 22,
+      "search": 15,
+      "social": 0,
+      "horizon": 30,
+      "github": 30,
+      "reddit": 0,
+      "coStarred": 2
+    },
+    "dedup": {
+      "urlDropped": 6,
+      "titleDropped": 0
+    },
+    "scoring": {
+      "batches": 179,
+      "failed": 179,
+      "halveRetries": 86,
+      "keywordFallback": 93,
+      "hnWeighted": 0
+    },
+    "anchors": {
+      "loaded": 1,
+      "bands": [
+        "low"
+      ]
+    },
+    "output": {
+      "itemCount": 51,
+      "avgScore": 5,
+      "maxScore": 5,
+      "sectionCounts": {
+        "engineering": 51
+      }
+    }
   }
 ]
