@@ -2,22 +2,6 @@
   "id": "simonw",
   "stars": [
     {
-      "repo": "arjaythedev/twelve-dollar-server-challenge",
-      "url": "https://github.com/arjaythedev/twelve-dollar-server-challenge",
-      "description": "Implement one small API on SQLite in any language; we benchmark it on a $12 server (1 vCPU, 2 GB)",
-      "language": "C",
-      "stargazersCount": 608,
-      "starredBy": "simonw",
-      "starredAt": "2026-11-01T18:44:01Z",
-      "highlights": "",
-      "worthReading": "",
-      "topics": [],
-      "tags": [],
-      "score": 0,
-      "scoreReason": "",
-      "type": "github"
-    },
-    {
       "repo": "RikiyaT/lm_understand-logs",
       "url": "https://github.com/RikiyaT/lm_understand-logs",
       "description": "Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'",
@@ -468,6 +452,24 @@
       "likeCount": 61,
       "replyCount": 3,
       "repostCount": 6,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3n2qpk3vs2a",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3n2qpk3vs2a",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "I'm still getting my head around this, but it looks like this is the introduction of private data to atproto - so you can host private data on your PDS (or on Bluesky's hosted PDS) and grant access to a specific selected group of other users",
+      "createdAt": "2026-12-01T20:14:43.932Z",
+      "likeCount": 7,
+      "replyCount": 2,
+      "repostCount": 0,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1168,7 +1170,6 @@
     }
   ],
   "dailyCounts": [
-    1,
     2,
     1,
     1,
@@ -1197,6 +1198,7 @@
     0,
     1,
     0,
+    1,
     1
   ],
   "interestSummary": ""
