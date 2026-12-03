@@ -34,5 +34,44 @@
     "auxiliaryStale": [],
     "refusedWrite": false,
     "summary": "ok"
+  },
+  {
+    "runAt": "2026-12-03T04:26:54.216Z",
+    "weekRelative": "2026-12-03",
+    "sources": [
+      {
+        "name": "arena",
+        "count": 0,
+        "previousCount": 50,
+        "status": "empty",
+        "note": "critical source returned 0 rows"
+      },
+      {
+        "name": "aider",
+        "count": 30,
+        "previousCount": 30,
+        "ageDays": 222.1853497222222,
+        "status": "ok"
+      },
+      {
+        "name": "sweBench",
+        "count": 30,
+        "previousCount": 30,
+        "status": "ok"
+      },
+      {
+        "name": "liveCodeBench",
+        "count": 28,
+        "previousCount": 28,
+        "status": "ok"
+      }
+    ],
+    "criticalEmpty": [
+      "arena"
+    ],
+    "auxiliaryFallback": [],
+    "auxiliaryStale": [],
+    "refusedWrite": false,
+    "summary": "partial: 1 critical source(s) empty (arena)"
   }
 ]
