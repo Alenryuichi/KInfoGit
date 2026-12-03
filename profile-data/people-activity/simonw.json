@@ -2,22 +2,6 @@
   "id": "simonw",
   "stars": [
     {
-      "repo": "RikiyaT/lm_understand-logs",
-      "url": "https://github.com/RikiyaT/lm_understand-logs",
-      "description": "Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'",
-      "language": "Python",
-      "stargazersCount": 500,
-      "starredBy": "simonw",
-      "starredAt": "2026-11-02T21:10:16Z",
-      "highlights": "",
-      "worthReading": "",
-      "topics": [],
-      "tags": [],
-      "score": 0,
-      "scoreReason": "",
-      "type": "github"
-    },
-    {
       "repo": "KraXen72/genanki-web",
       "url": "https://github.com/KraXen72/genanki-web",
       "description": "",
@@ -97,42 +81,6 @@
     }
   ],
   "posts": [
-    {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mze2gvcx4s2u",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3mze2gvcx4s2u",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "In updating a graphic showing U.S. company AI adoption over time according to a long-running U.S. Census Bureau survey, I found out that the Bureau's work has been sullied by that asinine \"Super Intelligence\" executive order simonwillison.net/2026/Nov/2/c...",
-      "createdAt": "2026-11-02T19:24:53.543Z",
-      "likeCount": 43,
-      "replyCount": 2,
-      "repostCount": 7,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
-    {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mzgb77cpis2w",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3mzgb77cpis2w",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "There's a buzzy new paper about GPT-6 Astra being able to directly interpret model weights (prompts full of floating point numbers) - I tried it with Qwen 3.8 27B on my laptop and found that, after 45+ minutes, that model could achieve the same thing simonwillison.net/2026/Nov/3/q...",
-      "createdAt": "2026-11-03T16:31:11.256Z",
-      "likeCount": 207,
-      "replyCount": 13,
-      "repostCount": 22,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
     {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mzh4tiie3s2d",
       "url": "https://bsky.app/profile/simonwillison.net/post/3mzh4tiie3s2d",
@@ -470,6 +418,42 @@
       "likeCount": 7,
       "replyCount": 2,
       "repostCount": 0,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3nifqs3g22q",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago! www.youtube.com/watch?v=_M0V...",
+      "createdAt": "2026-12-02T00:19:08.528Z",
+      "likeCount": 37,
+      "replyCount": 7,
+      "repostCount": 4,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3pzci2ri22t",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data  www.youtube.com/watch?v=gRBV...",
+      "createdAt": "2026-12-03T00:26:51.800Z",
+      "likeCount": 8,
+      "replyCount": 1,
+      "repostCount": 1,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1167,11 +1151,19 @@
       "highlights": "",
       "worthReading": "",
       "type": "blog"
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "author": "Simon Willison",
+      "publishedAt": "2026-11-29T23:58:09+00:00",
+      "summary": "<p>I made <a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">my second appearance</a> on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in...",
+      "highlights": "",
+      "worthReading": "",
+      "type": "blog"
     }
   ],
   "dailyCounts": [
-    2,
-    1,
     1,
     0,
     1,
@@ -1198,6 +1190,8 @@
     0,
     1,
     0,
+    1,
+    1,
     1,
     1
   ],
