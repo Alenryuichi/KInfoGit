@@ -82,24 +82,6 @@
   ],
   "posts": [
     {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mzh4tiie3s2d",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3mzh4tiie3s2d",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "Anyone know how to stop the New York Times app from hijacking my phone's top bar like this?",
-      "createdAt": "2026-11-04T00:45:42.988Z",
-      "likeCount": 36,
-      "replyCount": 10,
-      "repostCount": 1,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
-    {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mznxnk6tfc2q",
       "url": "https://bsky.app/profile/simonwillison.net/post/3mznxnk6tfc2q",
       "author": {
@@ -454,6 +436,24 @@
       "likeCount": 8,
       "replyCount": 1,
       "repostCount": 1,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3sl2htb522o",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables\n\nIt starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed simonwillison.net/2026/Dec/3/c...",
+      "createdAt": "2026-12-04T00:49:49.948Z",
+      "likeCount": 14,
+      "replyCount": 3,
+      "repostCount": 2,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1164,7 +1164,6 @@
     }
   ],
   "dailyCounts": [
-    1,
     0,
     1,
     0,
@@ -1190,6 +1189,7 @@
     0,
     1,
     0,
+    1,
     1,
     1,
     1,
