@@ -78,6 +78,67 @@
       "score": 0,
       "scoreReason": "",
       "type": "github"
+    },
+    {
+      "repo": "prime-radiant-inc/evener",
+      "url": "https://github.com/prime-radiant-inc/evener",
+      "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
+      "language": "Go",
+      "stargazersCount": 229,
+      "starredBy": "simonw",
+      "starredAt": "2026-12-04T21:32:48Z",
+      "highlights": "",
+      "worthReading": "",
+      "topics": [
+        "ai-agent",
+        "cli",
+        "coding-agent",
+        "go",
+        "llm"
+      ],
+      "tags": [],
+      "score": 0,
+      "scoreReason": "",
+      "type": "github"
+    },
+    {
+      "repo": "tinybrowser-dev/tinybrowser",
+      "url": "https://github.com/tinybrowser-dev/tinybrowser",
+      "description": "A pretty tiny browser you can embed anywhere.",
+      "language": "Rust",
+      "stargazersCount": 242,
+      "starredBy": "simonw",
+      "starredAt": "2026-12-05T04:55:42Z",
+      "highlights": "",
+      "worthReading": "",
+      "topics": [
+        "browser",
+        "playwright",
+        "rust",
+        "wasm",
+        "webassembly",
+        "webdriver"
+      ],
+      "tags": [],
+      "score": 0,
+      "scoreReason": "",
+      "type": "github"
+    },
+    {
+      "repo": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "language": "Rust",
+      "stargazersCount": 616,
+      "starredBy": "simonw",
+      "starredAt": "2026-12-05T03:00:54Z",
+      "highlights": "",
+      "worthReading": "",
+      "topics": [],
+      "tags": [],
+      "score": 0,
+      "scoreReason": "",
+      "type": "github"
     }
   ],
   "posts": [
@@ -452,6 +513,42 @@
       "content": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables\n\nIt starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed simonwillison.net/2026/Dec/3/c...",
       "createdAt": "2026-12-04T00:49:49.948Z",
       "likeCount": 14,
+      "replyCount": 3,
+      "repostCount": 2,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3vch2cafc27",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "\"You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over something like Tailscale.\"\n\nI'm very optimistic about this pattern of personal software",
+      "createdAt": "2026-12-05T02:53:47.505Z",
+      "likeCount": 93,
+      "replyCount": 12,
+      "repostCount": 5,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3vaszbzls27",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide\n\nIt even supports plugins!\n\nwww.youtube.com/watch?v=NbAp...",
+      "createdAt": "2026-12-05T02:24:41.617Z",
+      "likeCount": 21,
       "replyCount": 3,
       "repostCount": 2,
       "highlights": "",
@@ -1164,7 +1261,6 @@
     }
   ],
   "dailyCounts": [
-    0,
     1,
     0,
     2,
@@ -1193,7 +1289,8 @@
     1,
     1,
     1,
-    1
+    2,
+    4
   ],
   "interestSummary": ""
 }
