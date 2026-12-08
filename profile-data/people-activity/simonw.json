@@ -2,22 +2,6 @@
   "id": "simonw",
   "stars": [
     {
-      "repo": "KraXen72/genanki-web",
-      "url": "https://github.com/KraXen72/genanki-web",
-      "description": "",
-      "language": "TypeScript",
-      "stargazersCount": 1,
-      "starredBy": "simonw",
-      "starredAt": "2026-11-08T10:32:34Z",
-      "highlights": "",
-      "worthReading": "",
-      "topics": [],
-      "tags": [],
-      "score": 0,
-      "scoreReason": "",
-      "type": "github"
-    },
-    {
       "repo": "aws/aws-emulator",
       "url": "https://github.com/aws/aws-emulator",
       "description": "AWS Emulator is a local emulator of the AWS APIs.",
@@ -165,24 +149,6 @@
     }
   ],
   "posts": [
-    {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mzrfku36422q",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3mzrfku36422q",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "Was watching Elsbeth and recognised the outside of their police precinct building... it's the General Society of Mechanics and Tradesmen of the City of New York, home to the John M. Mossman Lock Collection! www.niche-museums.com/118",
-      "createdAt": "2026-11-08T02:48:34.210Z",
-      "likeCount": 31,
-      "replyCount": 1,
-      "repostCount": 1,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
     {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mzu42ujywk24",
       "url": "https://bsky.app/profile/simonwillison.net/post/3mzu42ujywk24",
@@ -610,6 +576,24 @@
       "likeCount": 31,
       "replyCount": 1,
       "repostCount": 4,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n44pih4qfs2h",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette www.youtube.com/watch?v=Ssea...",
+      "createdAt": "2026-12-08T01:35:51.323Z",
+      "likeCount": 21,
+      "replyCount": 5,
+      "repostCount": 1,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1317,10 +1301,19 @@
       "highlights": "",
       "worthReading": "",
       "type": "blog"
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-07T21:46:56+00:00",
+      "summary": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models...",
+      "highlights": "",
+      "worthReading": "",
+      "type": "blog"
     }
   ],
   "dailyCounts": [
-    2,
     2,
     2,
     1,
@@ -1349,6 +1342,7 @@
     2,
     5,
     2,
+    1,
     1
   ],
   "interestSummary": ""
