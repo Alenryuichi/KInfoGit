@@ -4,14 +4,40 @@
     <title>Stars &amp; Posts — Kylin Miao</title>
     <link>https://kylinmiao.me/stars/</link>
     <description>Daily curated GitHub starred repos, Bluesky/X posts, YouTube videos and blog articles from AI leaders with AI-powered summaries.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 13:56:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:55:00 GMT</lastBuildDate>
     <atom:link href="https://kylinmiao.me/stars/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stars &amp; Posts — 2026-12-09</title>
+      <link>https://kylinmiao.me/stars/2026-12-09/</link>
+      <guid isPermaLink="true">https://kylinmiao.me/stars/2026-12-09/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Bluesky Posts:
+* Simon Willison: Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals ...
+* Simon Willison: Today&apos;s advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting an...
+* Mark Riedl: Here we go! NeurIPS Atlanta doors have opened
+* Marc Lanctot: At #NeurIPS2026 ? Please post some photos ! 📷👍🫵
+* hardmaru: Excited to share AutoSim from our team at #NeurIPS2026!
+
+Instead of fitting black-box neural weights to physics data, AutoSim uses coding agents + ope...
+* Ethan Mollick: For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. 
+
+This paper shows how AI use...
+* Emily M. Bender: Proud to have Mystery AI Hype Theater 3000 featured alongside other University of Washington College of Arts &amp; Sciences podcasts:
+
+artsci.washington.e...
+
+Blog Articles:
+* dbshare.town publishes SQLite databases via AT Protocol and Bluesky — Simon Willison: &lt;p&gt;&lt;a href=&quot;https://dbshare.town/&quot;&gt;dbshare.town&lt;/a&gt; by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky&apos;s &lt;a href=&quot;ht...</description>
+    </item>
     <item>
       <title>Stars &amp; Posts — 2026-12-08</title>
       <link>https://kylinmiao.me/stars/2026-12-08/</link>
       <guid isPermaLink="true">https://kylinmiao.me/stars/2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Bluesky Posts:
+      <description>GitHub Repos:
+* asg017/dbshare.town — ATProto site for sharing databases with others [TypeScript]
+
+Bluesky Posts:
 * Simon Willison: I made a video covering what&apos;s new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and de...
 * Nathan Lambert: I&apos;ve been working on a lecture this fall for intro to AI or intro to RL courses, to build on the more theoretical material on RL and explain how it tr...
 * Ethan Mollick: What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) &amp; seems a Vingean Singula...
@@ -20,7 +46,17 @@
 W...
 * Emily M. Bender: Calling all members of NAACL -- don&apos;t forget to vote (deadline: 12/12)
 
-I have to say, I am *extremely* impressed with the slate of candidates. Thank ...</description>
+I have to say, I am *extremely* impressed with the slate of candidates. Thank ...
+* Mark Riedl: Georgia Tech has a new School of Arts, Entertainment, and Creative Technologies. They are hiring tenure-track faculty:
+
+- Physical Computing, Creative...
+* Mark Riedl: The calm before the storm. NeurIPS Atlanta kicks off Wednesday
+* Thomas Dietterich: It’s always eye-opening to travel to Europe. NYTimes indicates it has 336 vendors who want to see my cookies.
+* Nathan Lambert: If you&apos;re experimenting with using agents to make slides, a few pieces of advice:
+1. Don&apos;t lock yourself into one model&apos;s ecosystem (e.g. just claude ...
+* Ethan Mollick: 🚨New paper from our lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn&apos;t needed. We...
+* Emily M. Bender: Gah, a new vector for spam. My dude, if you spent 2 seconds searching, you&apos;d see that I already have a Fedi account, which I use, and to which I do no...
+* Ben Recht: Why is the Jacobian Conjecture still open in dimension 2? Stop leaving us hanging, mathematicians.</description>
     </item>
     <item>
       <title>Stars &amp; Posts — 2026-12-07</title>
@@ -968,43 +1004,6 @@ Fitness Coach Claude (Fable 5.2): &quot;Drop a few pounds. Going from about 168 
 * Ethan Mollick: Another weird AI game project: I asked Claude Fable 5.2 for a fantasy transport sim with Discworld meets Lord of the Rings vibes. Then I left it to a ...
 * Ethan Mollick: Had early access to Gemini 4 Carbon, it is a very good model that improves on Argon. It is useful to have an AI that thinks differently than Claude/GP...
 * Ben Recht: Prediction markets are inarguably only for gambling. But what part of finance isn’t gambling? (This isn’t a rhetorical question, I swear.)</description>
-    </item>
-    <item>
-      <title>Stars &amp; Posts — 2026-11-09</title>
-      <link>https://kylinmiao.me/stars/2026-11-09/</link>
-      <guid isPermaLink="true">https://kylinmiao.me/stars/2026-11-09/</guid>
-      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
-      <description>GitHub Repos:
-* jamesondh/chimera-vocal-synth — the ultimate vocal synthesizer - sing, speak, beatbox, and more [Rust]
-* huggingface/Repo2RLEnv — Turn any repository into verifiable RL environments for coding agents - Harbor tasks you can train on, evaluate and share on the Hugging Face Hub [Python]
-
-Bluesky Posts:
-* Simon Willison: I&apos;ve recently started hiding the bulk of my AI-generated GitHub PR descriptions behind a collapsed &lt;details&gt;&lt;summary&gt; HTML tag (thankfully supported b...
-* Mark Riedl: Roko’s Honeytrap
-* hardmaru: There’s a manga about Alan Turing at Tsutaya bookstore
-* hardmaru: We are building our first mobile app! 🐟
-
-This is a new direction for Sakana AI, and we are looking for early beta testers to help shape it before we ...
-* Simon Willison: There is a mysterious intermittent beep coming from somewhere in your room of unopened boxes. Do you:
-
-1. Open the boxes methodically one by one until...
-* Mark Riedl: We must win the race for AI against China. Unless GPUs are being smuggled through my best friends new f**kbuddy&apos;s company.
-* Nathan Lambert: Im very excited for more labs to compete with Anthropic and distribute AI research abilties, knowing the safety community and others will build immens...
-* Nathan Lambert: Will we ever see a rebalancing where the open models popular on OpenRouter aren&apos;t predominantly Chinese? When? 
-dashboard.interconnects.ai?dlhide=loca...
-* Ethan Mollick: In one of my favorite experiments, I told Fable 5.2 to build an endless, hands-off journey through 3D worlds linked by portals. 
-
-25,000 agents create...
-* Ethan Mollick: In addition to more serious examples I shared in my post, I had Fable 5.2 build a parody reverse Scooby Doo game where you have to scare away meddling...
-* Ethan Mollick: I had early access to Fable 5.2 for a bit &amp; I think  it crosses the line into being a sort of Jagged AGI. Here, I have it launch a business, do academ...
-* Emily M. Bender: Here&apos;s a thing that folks engaged in paranormal relationships seem to often forget: The other person has no idea who you are, what you stand for, nor ...
-* Emily M. Bender: @mjcrockett.bsky.social is focused on Cognitive Science in particular here, but their remarks apply very broadly to all scholarship.
-
-Required watchin...
-
-Blog Articles:
-* Hide your slop PR descriptions behind &lt;details&gt;&lt;summary&gt; — Simon Willison: &lt;p&gt;Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I u...
-* Locating the source of a mysterious beep with Claude — Simon Willison: &lt;p&gt;Our house has a box room, full of boxes that we still haven&apos;t unpacked from our last move. A couple of weeks ago something in that room started &lt;em...</description>
     </item>
   </channel>
 </rss>

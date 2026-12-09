@@ -146,45 +146,28 @@
       "score": 0,
       "scoreReason": "",
       "type": "github"
+    },
+    {
+      "repo": "asg017/dbshare.town",
+      "url": "https://github.com/asg017/dbshare.town",
+      "description": "ATProto site for sharing databases with others",
+      "language": "TypeScript",
+      "stargazersCount": 10,
+      "starredBy": "simonw",
+      "starredAt": "2026-12-08T18:43:14Z",
+      "highlights": "",
+      "worthReading": "",
+      "topics": [
+        "atproto",
+        "dbshare"
+      ],
+      "tags": [],
+      "score": 0,
+      "scoreReason": "",
+      "type": "github"
     }
   ],
   "posts": [
-    {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mzu42ujywk24",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3mzu42ujywk24",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "I've recently started hiding the bulk of my AI-generated GitHub PR descriptions behind a collapsed <details><summary> HTML tag (thankfully supported by GitHub Markdown) and I think it's a useful pattern for making PR slop a little bit less exhausting simonwillison.net/2026/Nov/9/d...",
-      "createdAt": "2026-11-09T04:36:33.369Z",
-      "likeCount": 147,
-      "replyCount": 14,
-      "repostCount": 11,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
-    {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mzvuqd4ndk24",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3mzvuqd4ndk24",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "There is a mysterious intermittent beep coming from somewhere in your room of unopened boxes. Do you:\n\n1. Open the boxes methodically one by one until you find it\n\n2. Vibe code software that lets you set up two laptops, two iPads and a phone in various points around the room to triangulate it",
-      "createdAt": "2026-11-09T21:30:42.842Z",
-      "likeCount": 93,
-      "replyCount": 21,
-      "repostCount": 2,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
     {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mzyd7r6ttc24",
       "url": "https://bsky.app/profile/simonwillison.net/post/3mzyd7r6ttc24",
@@ -594,6 +577,42 @@
       "likeCount": 21,
       "replyCount": 5,
       "repostCount": 1,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4akl3dv6k2j",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4akl3dv6k2j",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December pycon.blogspot.com/2026/11/pyco...",
+      "createdAt": "2026-12-09T14:18:29.883Z",
+      "likeCount": 11,
+      "replyCount": 1,
+      "repostCount": 0,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n47c4wzel22z",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data www.youtube.com/watch?v=bCYr...",
+      "createdAt": "2026-12-09T02:14:45.907Z",
+      "likeCount": 20,
+      "replyCount": 2,
+      "repostCount": 0,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1311,10 +1330,19 @@
       "highlights": "",
       "worthReading": "",
       "type": "blog"
+    },
+    {
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-09T04:01:29+00:00",
+      "summary": "<p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the...",
+      "highlights": "",
+      "worthReading": "",
+      "type": "blog"
     }
   ],
   "dailyCounts": [
-    2,
     2,
     1,
     0,
@@ -1343,7 +1371,8 @@
     5,
     2,
     1,
-    1
+    2,
+    2
   ],
   "interestSummary": ""
 }
