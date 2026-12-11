@@ -2,22 +2,6 @@
   "id": "simonw",
   "stars": [
     {
-      "repo": "aws/aws-emulator",
-      "url": "https://github.com/aws/aws-emulator",
-      "description": "AWS Emulator is a local emulator of the AWS APIs.",
-      "language": "Rust",
-      "stargazersCount": 3436,
-      "starredBy": "simonw",
-      "starredAt": "2026-11-11T20:52:23Z",
-      "highlights": "",
-      "worthReading": "",
-      "topics": [],
-      "tags": [],
-      "score": 0,
-      "scoreReason": "",
-      "type": "github"
-    },
-    {
       "repo": "lexifina/global-law",
       "url": "https://github.com/lexifina/global-law",
       "description": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
@@ -630,6 +614,24 @@
       "createdAt": "2026-12-10T01:02:55.638Z",
       "likeCount": 50,
       "replyCount": 6,
+      "repostCount": 4,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4e2xk72rk2l",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4e2xk72rk2l",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite www.youtube.com/watch?v=cHWT...",
+      "createdAt": "2026-12-10T23:49:47.188Z",
+      "likeCount": 36,
+      "replyCount": 8,
       "repostCount": 4,
       "highlights": "",
       "worthReading": "",
@@ -1361,7 +1363,6 @@
     }
   ],
   "dailyCounts": [
-    1,
     0,
     1,
     1,
@@ -1390,7 +1391,8 @@
     1,
     2,
     4,
-    1
+    2,
+    0
   ],
   "interestSummary": ""
 }
