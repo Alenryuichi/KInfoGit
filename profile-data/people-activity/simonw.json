@@ -2,29 +2,6 @@
   "id": "simonw",
   "stars": [
     {
-      "repo": "lexifina/global-law",
-      "url": "https://github.com/lexifina/global-law",
-      "description": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
-      "language": "HTML",
-      "stargazersCount": 2019,
-      "starredBy": "simonw",
-      "starredAt": "2026-11-14T16:47:04Z",
-      "highlights": "",
-      "worthReading": "",
-      "topics": [
-        "git",
-        "law",
-        "legal-tech",
-        "legislation",
-        "mcp",
-        "open-data"
-      ],
-      "tags": [],
-      "score": 0,
-      "scoreReason": "",
-      "type": "github"
-    },
-    {
       "repo": "muruhq/muru",
       "url": "https://github.com/muruhq/muru",
       "description": "Routing edge, control plane and Python runtime for WSGI and ASGI applications, with zero-downtime releases, traffic management and Python-aware process management.",
@@ -649,6 +626,60 @@
       "likeCount": 549,
       "replyCount": 74,
       "repostCount": 54,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/...",
+      "createdAt": "2026-12-13T22:18:16.426Z",
+      "likeCount": 46,
+      "replyCount": 0,
+      "repostCount": 2,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4kvnjxv5k2d",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4kvnjxv5k2d",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky\n\nI'm also now publishing these videos with an illustrated transcript combining the text from the video (thanks, MacWhisper) with frames from the video datasette.io/videos/day-1...",
+      "createdAt": "2026-12-13T17:03:20.869Z",
+      "likeCount": 85,
+      "replyCount": 11,
+      "repostCount": 13,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work datasette.io/videos/day-1...",
+      "createdAt": "2026-12-14T00:51:05.495Z",
+      "likeCount": 57,
+      "replyCount": 10,
+      "repostCount": 4,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1376,10 +1407,19 @@
       "highlights": "",
       "worthReading": "",
       "type": "blog"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-13T22:16:51+00:00",
+      "summary": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">new GPT-6.3 Astra</a> is its talent for 2D and 3D animation and modeling.</p> <p>I'll...",
+      "highlights": "",
+      "worthReading": "",
+      "type": "blog"
     }
   ],
   "dailyCounts": [
-    1,
     0,
     0,
     2,
@@ -1408,7 +1448,8 @@
     2,
     1,
     1,
-    0
+    2,
+    1
   ],
   "interestSummary": ""
 }
