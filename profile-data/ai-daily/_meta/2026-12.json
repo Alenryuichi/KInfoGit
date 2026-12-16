@@ -469,26 +469,26 @@
   },
   {
     "date": "2026-12-16",
-    "timestamp": "2026-12-15T20:04:37.842Z",
-    "durationMs": 69786,
+    "timestamp": "2026-12-16T12:08:17.073Z",
+    "durationMs": 64099,
     "sources": {
       "rss": 38,
       "search": 11,
       "social": 0,
       "horizon": 30,
-      "github": 25,
+      "github": 23,
       "reddit": 0,
       "coStarred": 1
     },
     "dedup": {
-      "urlDropped": 5,
-      "titleDropped": 3
+      "urlDropped": 4,
+      "titleDropped": 1
     },
     "scoring": {
-      "batches": 187,
-      "failed": 187,
-      "halveRetries": 90,
-      "keywordFallback": 97,
+      "batches": 189,
+      "failed": 189,
+      "halveRetries": 91,
+      "keywordFallback": 98,
       "hnWeighted": 0
     },
     "anchors": {
@@ -498,11 +498,11 @@
       ]
     },
     "output": {
-      "itemCount": 53,
+      "itemCount": 54,
       "avgScore": 5,
       "maxScore": 5,
       "sectionCounts": {
-        "engineering": 53
+        "engineering": 54
       }
     }
   }
