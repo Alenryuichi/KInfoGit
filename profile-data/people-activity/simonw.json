@@ -2,29 +2,6 @@
   "id": "simonw",
   "stars": [
     {
-      "repo": "muruhq/muru",
-      "url": "https://github.com/muruhq/muru",
-      "description": "Routing edge, control plane and Python runtime for WSGI and ASGI applications, with zero-downtime releases, traffic management and Python-aware process management.",
-      "language": "Rust",
-      "stargazersCount": 29,
-      "starredBy": "simonw",
-      "starredAt": "2026-11-21T23:52:11Z",
-      "highlights": "",
-      "worthReading": "",
-      "topics": [
-        "asgi",
-        "deployment",
-        "python",
-        "rust",
-        "web-server",
-        "wsgi"
-      ],
-      "tags": [],
-      "score": 0,
-      "scoreReason": "",
-      "type": "github"
-    },
-    {
       "repo": "prime-radiant-inc/evener",
       "url": "https://github.com/prime-radiant-inc/evener",
       "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
@@ -145,24 +122,6 @@
     }
   ],
   "posts": [
-    {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2tsb6pguk27",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n2tsb6pguk27",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "Gemini 4 tip: the difference between Gemini 4 Hydrogen on \"high\" thinking effort and that same model on \"xhigh\" is VERY significant\n\nHere's the high v.s. the xhigh pelican - high cost 3.99 cents and used 5,311 output tokens, xhigh cost 23.61 cents and used 31,477 output tokens",
-      "createdAt": "2026-11-21T19:06:19.565Z",
-      "likeCount": 80,
-      "replyCount": 13,
-      "repostCount": 8,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
     {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2uxw3563224",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n2uxw3563224",
@@ -732,6 +691,42 @@
       "content": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California)\nus.pycon.org/2027/speakin...",
       "createdAt": "2026-12-18T22:02:33.170Z",
       "likeCount": 12,
+      "replyCount": 4,
+      "repostCount": 1,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n555pt2hvk2p",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n555pt2hvk2p",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a <datasette-lite> web Component, making it trivial to drop into any web page with any data - here's a video demo datasette.io/videos/day-2...",
+      "createdAt": "2026-12-20T23:15:42.726Z",
+      "likeCount": 27,
+      "replyCount": 5,
+      "repostCount": 2,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n55qchksac2e",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "TIL Ernst & Young call themselves \"EY\" these days - after I landed on an article on ey.com and then spent five minutes hunting around trying to figure out if that was a company with any kind of a reputation\n\nEven their \"About\" page didn't help",
+      "createdAt": "2026-12-21T04:48:15.566Z",
+      "likeCount": 20,
       "replyCount": 4,
       "repostCount": 1,
       "highlights": "",
@@ -1474,7 +1469,6 @@
     }
   ],
   "dailyCounts": [
-    2,
     1,
     2,
     1,
@@ -1503,7 +1497,8 @@
     2,
     2,
     0,
-    0
+    1,
+    1
   ],
   "interestSummary": ""
 }
