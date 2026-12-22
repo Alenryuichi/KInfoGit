@@ -1,0 +1,324 @@
+{
+  "updatedAt": "2026-12-22T12:49:50.052Z",
+  "frameworks": [
+    {
+      "id": "spec-kit",
+      "name": "Spec-Kit",
+      "category": "toolkit",
+      "description": "GitHub 官方 spec-driven development toolkit，constitution → specify → plan → tasks → implement",
+      "website": "https://github.com/github/spec-kit",
+      "github": {
+        "repo": "github/spec-kit",
+        "stars": 156539,
+        "forks": 14039,
+        "openIssues": 217,
+        "pushedAt": "2026-12-21T14:47:55Z",
+        "latestRelease": {
+          "tag": "v1.5.1",
+          "publishedAt": "2026-12-15T17:14:11Z"
+        },
+        "weeklyCommits": 1,
+        "contributors": 390
+      }
+    },
+    {
+      "id": "bmad",
+      "name": "BMAD Method",
+      "category": "agent-framework",
+      "description": "21 个专家角色 (PM/架构师/Dev/QA…) + 34+ workflows 的 AI 驱动敏捷开发框架",
+      "website": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "github": {
+        "repo": "bmad-code-org/BMAD-METHOD",
+        "stars": 57177,
+        "forks": 6293,
+        "openIssues": 37,
+        "pushedAt": "2026-12-22T04:30:14Z",
+        "latestRelease": {
+          "tag": "v7.2.1",
+          "publishedAt": "2026-12-07T02:39:26Z"
+        },
+        "weeklyCommits": 0,
+        "contributors": 167
+      },
+      "npm": {
+        "package": "bmad-method",
+        "latestVersion": "7.2.1",
+        "weeklyDownloads": 29448,
+        "lastPublishedAt": "2026-12-07T02:45:23.690Z"
+      }
+    },
+    {
+      "id": "openspec",
+      "name": "OpenSpec",
+      "category": "toolkit",
+      "description": "轻量 spec-driven development，brownfield 友好，fluid iterative 变更管理",
+      "website": "https://github.com/Fission-AI/OpenSpec",
+      "github": {
+        "repo": "Fission-AI/OpenSpec",
+        "stars": 77604,
+        "forks": 5319,
+        "openIssues": 274,
+        "pushedAt": "2026-12-22T02:51:13Z",
+        "latestRelease": {
+          "tag": "v2.4.2",
+          "publishedAt": "2026-12-21T18:36:01Z"
+        },
+        "weeklyCommits": 2,
+        "contributors": 151
+      },
+      "npm": {
+        "package": "openspec",
+        "latestVersion": "0.0.0",
+        "weeklyDownloads": 1067,
+        "lastPublishedAt": "2019-04-09T11:53:58.989Z"
+      }
+    },
+    {
+      "id": "gsd",
+      "name": "GSD-2",
+      "category": "toolkit",
+      "description": "自主 agent CLI — Milestone→Slice→Task 分层执行，crash recovery + 成本追踪",
+      "website": "https://github.com/gsd-build/gsd-2",
+      "github": {
+        "repo": "gsd-build/gsd-2",
+        "stars": 7710,
+        "forks": 751,
+        "openIssues": 20,
+        "pushedAt": "2026-05-22T23:08:59Z",
+        "latestRelease": {
+          "tag": "v3.0.0",
+          "publishedAt": "2026-05-14T20:41:50Z"
+        },
+        "weeklyCommits": 0,
+        "contributors": 95
+      },
+      "npm": {
+        "package": "gsd-pi",
+        "latestVersion": "3.0.0",
+        "weeklyDownloads": 556,
+        "lastPublishedAt": "2026-05-14T20:41:45.417Z"
+      }
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro",
+      "category": "ide",
+      "description": "AWS 出品 agentic IDE，EARS notation spec-driven + Agent Hooks + autopilot",
+      "website": "https://kiro.dev"
+    },
+    {
+      "id": "tessl",
+      "name": "Tessl",
+      "category": "platform",
+      "description": "Agent enablement platform — skill registry + performance evaluation，Snyk 创始人创办",
+      "website": "https://tessl.io",
+      "npm": {
+        "package": "tessl",
+        "latestVersion": "0.130.0",
+        "weeklyDownloads": 6116,
+        "lastPublishedAt": "2026-12-16T14:38:58.604Z"
+      }
+    },
+    {
+      "id": "rulebook-ai",
+      "name": "Rulebook-AI",
+      "category": "toolkit",
+      "description": "一次定义 rules 环境，同步到 10+ AI 工具 (Cursor/Claude Code/Copilot/...)",
+      "website": "https://github.com/botingw/rulebook-ai",
+      "github": {
+        "repo": "botingw/rulebook-ai",
+        "stars": 613,
+        "forks": 96,
+        "openIssues": 24,
+        "pushedAt": "2025-10-03T00:56:25Z",
+        "weeklyCommits": 0,
+        "contributors": 6
+      },
+      "npm": {
+        "package": "rulebook-ai",
+        "latestVersion": "0.1.1",
+        "weeklyDownloads": 34,
+        "lastPublishedAt": "2026-10-28T14:32:32.781Z"
+      }
+    },
+    {
+      "id": "awesome-cursorrules",
+      "name": "awesome-cursorrules",
+      "category": "rules",
+      "description": "39k★ 社区 .cursorrules 模板合集，150+ 框架/语言覆盖",
+      "website": "https://github.com/PatrickJS/awesome-cursorrules",
+      "github": {
+        "repo": "PatrickJS/awesome-cursorrules",
+        "stars": 41261,
+        "forks": 3605,
+        "openIssues": 177,
+        "pushedAt": "2026-05-30T18:01:29Z",
+        "weeklyCommits": 0,
+        "contributors": 87
+      }
+    }
+  ],
+  "discovered": [
+    {
+      "name": "go-zero",
+      "fullName": "zeromicro/go-zero",
+      "stars": 33481,
+      "description": "A cloud-native Go microservices framework with cli tool for productivity.",
+      "url": "https://github.com/zeromicro/go-zero",
+      "language": "Go",
+      "pushedAt": "2026-12-21T23:54:11Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "elephant-goldfish-model",
+      "fullName": "google/elephant-goldfish-model",
+      "stars": 27895,
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "language": "Python",
+      "pushedAt": "2026-12-21T19:08:20Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "gsd-core",
+      "fullName": "open-gsd/gsd-core",
+      "stars": 12483,
+      "description": "Git. Ship. Done - Core",
+      "url": "https://github.com/open-gsd/gsd-core",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-22T07:22:21Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "gentle-ai",
+      "fullName": "Gentleman-Programming/gentle-ai",
+      "stars": 10076,
+      "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
+      "url": "https://github.com/Gentleman-Programming/gentle-ai",
+      "language": "Go",
+      "pushedAt": "2026-12-22T12:43:28Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "thinkrail",
+      "fullName": "JetBrains/thinkrail",
+      "stars": 8635,
+      "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+      "url": "https://github.com/JetBrains/thinkrail",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-22T12:43:56Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "agent-os",
+      "fullName": "buildermethods/agent-os",
+      "stars": 5707,
+      "description": "Agent OS is a system for injecting your codebase standards and writing better specs for spec-driven development.",
+      "url": "https://github.com/buildermethods/agent-os",
+      "language": "Shell",
+      "pushedAt": "2026-10-07T04:18:58Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "cc-sdd",
+      "fullName": "gotalab/cc-sdd",
+      "stars": 3816,
+      "description": "Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex, Cursor, Copilot, Windsurf, OpenCode, Gemini CLI, and Antigravity.",
+      "url": "https://github.com/gotalab/cc-sdd",
+      "language": "TypeScript",
+      "pushedAt": "2026-10-22T03:43:11Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "gentle-shell",
+      "fullName": "Gentleman-Programming/gentle-shell",
+      "stars": 3524,
+      "description": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI and Organic Driven Development (ODD).",
+      "url": "https://github.com/Gentleman-Programming/gentle-shell",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-22T11:40:34Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "qualitylayer",
+      "fullName": "maxritter/qualitylayer",
+      "stars": 2189,
+      "description": "The local-first software factory with you in the loop. Plan, implement, and verify software with your own coding agents.",
+      "url": "https://github.com/maxritter/qualitylayer",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-21T16:31:25Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    },
+    {
+      "name": "spec-kitty",
+      "fullName": "open-kitty/spec-kitty",
+      "stars": 1794,
+      "description": "Open-source CLI for spec-driven development with AI coding agents. Keeps specs, plans, work packages, reviews and merge decisions in your Git repository and runs agents in parallel in isolated worktrees. Works with Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, OpenCode and more. The operational core of Open Kitty.",
+      "url": "https://github.com/open-kitty/spec-kitty",
+      "language": "Python",
+      "pushedAt": "2026-12-22T12:47:24Z",
+      "discoveredAt": "2026-12-22",
+      "source": "github"
+    }
+  ],
+  "deltas": [
+    {
+      "frameworkId": "spec-kit",
+      "starsDelta": 91,
+      "npmDelta": null
+    },
+    {
+      "frameworkId": "bmad",
+      "starsDelta": 61,
+      "npmDelta": -870
+    },
+    {
+      "frameworkId": "openspec",
+      "starsDelta": 79,
+      "npmDelta": 50
+    },
+    {
+      "frameworkId": "gsd",
+      "starsDelta": -3,
+      "npmDelta": -442
+    },
+    {
+      "frameworkId": "kiro",
+      "starsDelta": null,
+      "npmDelta": null
+    },
+    {
+      "frameworkId": "tessl",
+      "starsDelta": null,
+      "npmDelta": -116
+    },
+    {
+      "frameworkId": "rulebook-ai",
+      "starsDelta": 0,
+      "npmDelta": -9
+    },
+    {
+      "frameworkId": "awesome-cursorrules",
+      "starsDelta": 4,
+      "npmDelta": null
+    }
+  ],
+  "weeklyDiff": {
+    "topGainer": {
+      "frameworkId": "spec-kit",
+      "delta": 91
+    },
+    "newDiscovered": [],
+    "exitedDiscovered": []
+  },
+  "insights": null
+}
