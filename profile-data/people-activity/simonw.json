@@ -123,24 +123,6 @@
   ],
   "posts": [
     {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2uxw3563224",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n2uxw3563224",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "Saw an excellent pelican in the harbor today",
-      "createdAt": "2026-11-22T06:20:08.909Z",
-      "likeCount": 73,
-      "replyCount": 7,
-      "repostCount": 0,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
-    {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2zbiqydh22d",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n2zbiqydh22d",
       "author": {
@@ -729,6 +711,24 @@
       "likeCount": 20,
       "replyCount": 4,
       "repostCount": 1,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n57q5663m22m",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/Dec/21/...",
+      "createdAt": "2026-12-21T23:50:37.414Z",
+      "likeCount": 54,
+      "replyCount": 6,
+      "repostCount": 3,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1466,10 +1466,19 @@
       "highlights": "",
       "worthReading": "",
       "type": "blog"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-21T23:47:39+00:00",
+      "summary": "<p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of...",
+      "highlights": "",
+      "worthReading": "",
+      "type": "blog"
     }
   ],
   "dailyCounts": [
-    1,
     2,
     1,
     0,
@@ -1498,7 +1507,8 @@
     2,
     0,
     1,
-    1
+    2,
+    0
   ],
   "interestSummary": ""
 }
