@@ -4,17 +4,48 @@
     <title>Stars &amp; Posts — Kylin Miao</title>
     <link>https://kylinmiao.me/stars/</link>
     <description>Daily curated GitHub starred repos, Bluesky/X posts, YouTube videos and blog articles from AI leaders with AI-powered summaries.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 09:49:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:31:56 GMT</lastBuildDate>
     <atom:link href="https://kylinmiao.me/stars/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stars &amp; Posts — 2026-12-23</title>
+      <link>https://kylinmiao.me/stars/2026-12-23/</link>
+      <guid isPermaLink="true">https://kylinmiao.me/stars/2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>GitHub Repos:
+* microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model. [Python]
+
+Bluesky Posts:
+* Simon Willison: New on the Datasette Advent calendar: Using OpenTelemetry Traces in Datasette to fix slow SQL by @alexgarcia.xyz - if you&apos;re unfamiliar with OpenTelem...
+* Mark Riedl: Someone is probably writing this right now
+* Mark Riedl: Wut?
+* Ethan Mollick: There exists a type of scientific diagram called a &quot;horrendogram&quot; whose point is not to clarify something, but to show how complex and messy reality i...
+* Ethan Mollick: The METR report on AI safety at Anthropic has a central tension.
+
+On one hand, they found no new major safety incident and rates of blatant misbehavio...
+* Ethan Mollick: I asked Opus 5.6 for a new translation of Cavafy&apos;s 1904 poem &quot;Waiting for the Barbarians&quot; (the best poem about ASI that is obviously not written about...</description>
+    </item>
     <item>
       <title>Stars &amp; Posts — 2026-12-22</title>
       <link>https://kylinmiao.me/stars/2026-12-22/</link>
       <guid isPermaLink="true">https://kylinmiao.me/stars/2026-12-22/</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Bluesky Posts:
+      <description>GitHub Repos:
+* zed-industries/gpui — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 [Rust]
+
+Bluesky Posts:
 * Mark Riedl: Hillarious and stupid. No one else is allowed to write an LLM except us. And anyone who wants to do it by hand (because it’s not that hard if you know...
 * Mark Riedl: A reporter asked me today what I thought about AI doomsday scenarios where ultra-smart AIs subvert powerful institutions and companies from within and...
-* Ethan Mollick: People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in m...</description>
+* Ethan Mollick: People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in m...
+* Mark Riedl: www.mcsweeneys.net/articles/tis...
+* Marc Lanctot: On the the ninth day of Retro Christmas, my true love gave to me: nine ladies dancing 💃💃💃💃💃💃💃💃💃, ... 👇
+* Ethan Mollick: Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but not standard Kuhnian normal science, either. I used the A...
+* Emily M. Bender: Yesterday, I did a short-notice video interview on this for Reuters. It wasn&apos;t for a specific show, but intended as a resource for their network.
+
+So ...
+* Ben Recht: Compelling pedagogy experiment of peer oral assessment by Sarah Dean at Cornell. Implementable with fewer resources than the Oxbridge tutorial model o...
+
+YouTube Videos:
+* Native Position Reindexing for Sparse Attention [Paper Review] (Yannic Kilcher)</description>
     </item>
     <item>
       <title>Stars &amp; Posts — 2026-12-21</title>
@@ -933,60 +964,6 @@ Historian Mark Humphries asked GPT-6.2 Astra...
 
 Blog Articles:
 * Three LLM inflection points in twelve months — Simon Willison: &lt;p&gt;I gave a keynote at the &lt;a href=&quot;https://ai.engineer/code/2026&quot;&gt;AI Engineer Code Summit&lt;/a&gt; a couple of weeks ago, constructed around the idea that...</description>
-    </item>
-    <item>
-      <title>Stars &amp; Posts — 2026-11-23</title>
-      <link>https://kylinmiao.me/stars/2026-11-23/</link>
-      <guid isPermaLink="true">https://kylinmiao.me/stars/2026-11-23/</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
-      <description>GitHub Repos:
-* ArthurBrussee/brush — 3D Reconstruction for all [Rust]
-
-Bluesky Posts:
-* Mark Riedl: I don&apos;t hesitate to block. undisclosed bots. People that are clearly using AI to write posts will probably be blocked too. 
-
-I&apos;m on social media to in...
-* Thomas Dietterich: Wonderful video
-* Ethan Mollick: Not that AI discourse has ever been great, but &quot;of course LLMs are good at math&quot; both misses that &quot;good at math&quot; is an *slight* understatement in the ...
-* Ethan Mollick: Yes, it is reasonable to expect AI models struggle more with unverifiable domains, but I do think it is worth noting that we also see very large gains...
-* Ben Recht: I love the internet. Also, it&apos;s good to know that I don&apos;t understand conditional probability. I&apos;m a lifelong learner.
-* Ben Recht: Passed the test.... and lost.
-
-(teams passing the test are now 4 and 43)
-* Ben Recht: The Jaguars just kicked a field goal from the 8-yard line. That broke every rule in the Go For 2 Down 8 flowchart. What do the models say to do now?
-
-...
-* Ben Recht: I had turned this miserable game off, and now I have to watch again. Curse you, Liam Coen.
-* Ben Recht: We&apos;ve got a live one here!
-* Simon Willison: I built (with a lot of help from Fable 5.2) a new datasette-charts plugin, which is my best attempt yet at having Datasette automatically pick credibl...
-* Simon Willison: I&apos;ve been trying out the first Ladybird browser alpha release - a from-scratch implementation of most of what it means to be a browser (CSS, HTML, JS,...
-* Mark Riedl: Wow
-* Mark Riedl: This is nonsense. AI did 25 years of math research in 3 months? What if AI did 25 years of AI research in 3 months? Do we get rogue AI? No. AI researc...
-* Marc Lanctot: 🚨 Funding opportunity! 🚨
-
-Check out this: @coop-ai.bsky.social PhD Fellowship 2027!
-
-Deadline is December 20th, 2026. 
-
-More info here: 👉 www.coope...
-* Marc Lanctot: Omg, really? 🤯
-
-nvidianews.nvidia.com/news/nvidia-...
-* Thomas Dietterich: Republicans are deciding that they are out of touch with voters. But you know who is really out of touch? @actblueorg.bsky.social. Do you guys realize...
-* Nathan Lambert: Happy to be a part of this open intelligence mini-doc by Modal. Very happy to get work on this mission with great friends in the space. www.youtube.co...
-* Nathan Lambert: It is an inevitable path of optimization that interpretable chain of thought goes away. It being intelligible is an inefficiency brought about how we ...
-* Ethan Mollick: Walmart seems determined not to make the same mistake with agentic commerce that it did with ecommerce. While Amazon is blocking agents, Walmart is em...
-* Emily M. Bender: Anyone else getting invitations to that very AI safety-coded event in Oakland CA in a few weeks that include the sentence &quot;It would be a pleasure to h...
-* Emily M. Bender: &quot;Given the likely cyberattacks on Microsoft, flights, banks, and now NSA, it&apos;s arguably a matter of US national security to *immediately* return the m...
-* Emily M. Bender: Curious how the folks who seem to enjoy using Claude etc to make slides or whatever feel about a) the data center polluting Boxtown (where 50% of Clau...
-* Emily M. Bender: Vent time:
-
-This is minor, really, in light of all the everything, but I&apos;m angry this morning about the way that communication channels corrode and lo...
-* angela zhou: looking forward to a quiet week of ... *checks inbox* all the automated journal / conf review emails
-* Ben Recht: How qualitative narratives and stories guide the management of uncertainty and risk.
-
-Blog Articles:
-* Ladybird&apos;s first alpha release — Simon Willison: &lt;p&gt;&lt;a href=&quot;https://ladybird.org&quot;&gt;Ladybird&lt;/a&gt; is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of t...</description>
     </item>
   </channel>
 </rss>
