@@ -123,24 +123,6 @@
   ],
   "posts": [
     {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3iiglmupc2n",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n3iiglmupc2n",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts simonwillison.net/2026/Nov/29/...",
-      "createdAt": "2026-11-30T00:36:17.978Z",
-      "likeCount": 61,
-      "replyCount": 3,
-      "repostCount": 6,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
-    {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3n2qpk3vs2a",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n3n2qpk3vs2a",
       "author": {
@@ -747,6 +729,42 @@
       "likeCount": 64,
       "replyCount": 6,
       "repostCount": 6,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra and Claude Opus 5.6 for editing video simonwillison.net/2026/Dec/29/...",
+      "createdAt": "2026-12-29T20:25:33.768Z",
+      "likeCount": 31,
+      "replyCount": 3,
+      "repostCount": 3,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tzhjogmk2p",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had",
+      "createdAt": "2026-12-30T01:30:43.472Z",
+      "likeCount": 198,
+      "replyCount": 13,
+      "repostCount": 9,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1494,10 +1512,19 @@
       "highlights": "",
       "worthReading": "",
       "type": "blog"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-29T20:24:35+00:00",
+      "summary": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a...",
+      "highlights": "",
+      "worthReading": "",
+      "type": "blog"
     }
   ],
   "dailyCounts": [
-    1,
     1,
     1,
     1,
@@ -1526,7 +1553,8 @@
     0,
     0,
     0,
-    0
+    1,
+    1
   ],
   "interestSummary": ""
 }
