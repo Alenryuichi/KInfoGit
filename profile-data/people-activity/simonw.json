@@ -123,24 +123,6 @@
   ],
   "posts": [
     {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3n2qpk3vs2a",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n3n2qpk3vs2a",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "I'm still getting my head around this, but it looks like this is the introduction of private data to atproto - so you can host private data on your PDS (or on Bluesky's hosted PDS) and grant access to a specific selected group of other users",
-      "createdAt": "2026-12-01T20:14:43.932Z",
-      "likeCount": 7,
-      "replyCount": 2,
-      "repostCount": 0,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
-    {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3nifqs3g22q",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q",
       "author": {
@@ -765,6 +747,24 @@
       "likeCount": 198,
       "replyCount": 13,
       "repostCount": 9,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5vxeavfns2z",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5vxeavfns2z",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "I've seen both ChatGPT and Claude say things like \"what surprised me most was...\" and I absolutely hate it",
+      "createdAt": "2026-12-30T19:58:25.592Z",
+      "likeCount": 129,
+      "replyCount": 18,
+      "repostCount": 5,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1527,7 +1527,6 @@
   "dailyCounts": [
     1,
     1,
-    1,
     2,
     5,
     2,
@@ -1554,7 +1553,8 @@
     0,
     0,
     1,
-    1
+    2,
+    0
   ],
   "interestSummary": ""
 }
