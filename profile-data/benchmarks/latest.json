@@ -5,21 +5,21 @@
       "model": "GPT-6.3 Astra (Max)",
       "elo": 1933,
       "org": "Openai",
-      "delta": -3
+      "delta": 0
     },
     {
       "rank": 2,
       "model": "Claude Opus 5.6 (Max)",
       "elo": 1914,
       "org": "Anthropic",
-      "delta": null
+      "delta": 0
     },
     {
       "rank": 3,
       "model": "Claude Opus 5.6 (High)",
       "elo": 1862,
       "org": "Anthropic",
-      "delta": 1
+      "delta": 0
     },
     {
       "rank": 4,
@@ -47,14 +47,14 @@
       "model": "Kimi K3.2 Flash (Max)",
       "elo": 1772,
       "org": "Moonshot",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 8,
       "model": "Claude Sonnet 5.5 (xHigh)",
       "elo": 1769,
       "org": "Anthropic",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 9,
@@ -68,14 +68,14 @@
       "model": "Gemini 4 Neon (xHigh)",
       "elo": 1760,
       "org": "Google",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 11,
       "model": "Gemini 4 Carbon (High)",
       "elo": 1758,
       "org": "Google",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 12,
@@ -89,7 +89,7 @@
       "model": "Gemini Helium (xHigh)",
       "elo": 1754,
       "org": "Google",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 14,
@@ -103,14 +103,14 @@
       "model": "MAI Code 2.1",
       "elo": 1742,
       "org": "Microsoft-ai",
-      "delta": 2
+      "delta": 0
     },
     {
       "rank": 16,
       "model": "Claude Fable 5.1 (Max)",
       "elo": 1740,
       "org": "Anthropic",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 17,
@@ -124,7 +124,7 @@
       "model": "Qwen4 Max (xHigh)",
       "elo": 1734,
       "org": "Alibaba",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 19,
@@ -145,14 +145,14 @@
       "model": "Gemini 4 Hydrogen (xHigh)",
       "elo": 1698,
       "org": "Google",
-      "delta": 1
+      "delta": 0
     },
     {
       "rank": 22,
       "model": "DeepSeek V4.1 Flash 20261214 (Max)",
       "elo": 1695,
       "org": "Deepseek",
-      "delta": 1
+      "delta": 0
     },
     {
       "rank": 23,
@@ -166,7 +166,7 @@
       "model": "GLM 5.4 (Max)",
       "elo": 1693,
       "org": "Zai",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 25,
@@ -187,7 +187,7 @@
       "model": "Kimi K3.1 Pro (Max)",
       "elo": 1682,
       "org": "Moonshot",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 28,
@@ -208,7 +208,7 @@
       "model": "Qwen3.8 Max",
       "elo": 1670,
       "org": "Alibaba",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 31,
@@ -222,7 +222,7 @@
       "model": "Kimi K3 (Max)",
       "elo": 1659,
       "org": "Moonshot",
-      "delta": 1
+      "delta": 0
     },
     {
       "rank": 33,
@@ -243,14 +243,14 @@
       "model": "Mistral 5 Flash (max)",
       "elo": 1656,
       "org": "Mistral",
-      "delta": -2
+      "delta": 0
     },
     {
       "rank": 36,
       "model": "Muse Ember 1.1 (Max)",
       "elo": 1656,
       "org": "Meta",
-      "delta": 1
+      "delta": 0
     },
     {
       "rank": 37,
@@ -285,14 +285,14 @@
       "model": "Inkling 2 Small",
       "elo": 1640,
       "org": "Thinky",
-      "delta": 1
+      "delta": 0
     },
     {
       "rank": 42,
       "model": "MiMo V2.6 Flash",
       "elo": 1635,
       "org": "Xiaomi",
-      "delta": -1
+      "delta": 0
     },
     {
       "rank": 43,
@@ -327,7 +327,7 @@
       "model": "Claude Fable 5 (High)",
       "elo": 1626,
       "org": "Anthropic",
-      "delta": 1
+      "delta": 0
     },
     {
       "rank": 48,
@@ -506,114 +506,108 @@
   "aiderLastUpdated": "2026-04-25",
   "sweBench": [
     {
+      "model": "Lingxi v2.0 x Minimax-m2.5",
+      "resolved": 81.2
+    },
+    {
+      "model": "InfCode",
+      "resolved": 79.4
+    },
+    {
       "model": "Sonar Foundation Agent + Claude 4.5 Opus",
-      "resolved": 79.2,
-      "org": "Sonar"
+      "resolved": 79.2
     },
     {
       "model": "live-SWE-agent + Claude 4.5 Opus medium (20251101)",
-      "resolved": 79.2,
-      "org": "UIUC"
+      "resolved": 79.2
     },
     {
       "model": "TRAE + Doubao-Seed-Code",
-      "resolved": 78.8,
-      "org": "ByteDance"
+      "resolved": 78.8
+    },
+    {
+      "model": "OpenHands + Claude Opus 4.5",
+      "resolved": 77.6
     },
     {
       "model": "live-SWE-agent + Gemini 3 Pro Preview (2025-11-18)",
-      "resolved": 77.4,
-      "org": "UIUC"
+      "resolved": 77.4
     },
     {
       "model": "EPAM AI/Run Developer Agent v20250719 + Claude 4 Sonnet",
-      "resolved": 76.8,
-      "org": "EPAM Systems, Inc."
+      "resolved": 76.8
     },
     {
       "model": "Atlassian Rovo Dev (2025-09-02)",
-      "resolved": 76.8,
-      "org": "Atlassian"
+      "resolved": 76.8
     },
     {
       "model": "Claude 4.5 Opus (high)",
-      "resolved": 76.8,
-      "org": "Anthropic"
+      "resolved": 76.8
     },
     {
       "model": "ACoder",
-      "resolved": 76.4,
-      "org": "ACoder"
+      "resolved": 76.4
+    },
+    {
+      "model": "KAT-Coder + TTS",
+      "resolved": 76.4
     },
     {
       "model": "Gemini 3 Flash (high)",
-      "resolved": 75.8,
-      "org": "Google DeepMind"
+      "resolved": 75.8
     },
     {
       "model": "MiniMax M2.5 (high)",
-      "resolved": 75.8,
-      "org": "Minimax"
+      "resolved": 75.8
     },
     {
       "model": "Warp",
-      "resolved": 75.6,
-      "org": "Warp"
+      "resolved": 75.6
     },
     {
       "model": "Claude 4.6 Opus",
-      "resolved": 75.6,
-      "org": "Anthropic"
+      "resolved": 75.6
     },
     {
       "model": "TRAE + Claude Sonnet 4 + Opus 4 + Sonnet 3.7 + Gemini 2.5 Pro",
-      "resolved": 75.2,
-      "org": "TRAE"
+      "resolved": 75.2
     },
     {
       "model": "Harness AI",
-      "resolved": 74.8,
-      "org": "Harness"
+      "resolved": 74.8
     },
     {
       "model": "Sonar Foundation Agent + Claude 4.5 Sonnet",
-      "resolved": 74.8,
-      "org": "Sonar"
+      "resolved": 74.8
     },
     {
       "model": "Lingxi-v1.5_claude-4-sonnet-20250514",
-      "resolved": 74.6,
-      "org": "Lingxi"
+      "resolved": 74.6
     },
     {
       "model": "JoyCode + Claude 4 Sonnet + GPT-4.1",
-      "resolved": 74.6,
-      "org": "JoyCode"
+      "resolved": 74.6
     },
     {
       "model": "Refact.ai Agent + Claude 4 Sonnet + o4-mini",
-      "resolved": 74.4,
-      "org": "Refact.ai"
+      "resolved": 74.4
     },
     {
       "model": "Prometheus-v1.2.1 + GPT-5",
-      "resolved": 74.4,
-      "org": "EuniAI"
+      "resolved": 74.4
     },
     {
       "model": "Claude 4.5 Opus (20251101) (medium)",
-      "resolved": 74.4,
-      "org": "Anthropic"
+      "resolved": 74.4
     },
     {
       "model": "Gemini 3 Pro Preview (2025-11-18)",
-      "resolved": 74.2,
-      "org": "Google DeepMind"
+      "resolved": 74.2
     },
     {
       "model": "Salesforce AI Research SAGE (OpenHands)",
-      "resolved": 73.8,
-      "org": "Salesforce AI Research"
+      "resolved": 73.8
     },
     {
       "model": "Tools + Claude 4 Opus (2025-05-22)",
@@ -621,37 +615,15 @@
     },
     {
       "model": "Salesforce AI Research SAGE (bash-only)",
-      "resolved": 73,
-      "org": "Salesforce AI Research"
+      "resolved": 73
     },
     {
       "model": "GLM 5 (high)",
-      "resolved": 72.8,
-      "org": "Z-AI"
+      "resolved": 72.8
     },
     {
       "model": "GPT 5.2 (high)",
-      "resolved": 72.8,
-      "org": "OpenAI"
-    },
-    {
-      "model": "GPT 5.2 Codex",
-      "resolved": 72.8,
-      "org": "OpenAI"
-    },
-    {
-      "model": "Tools + Claude 4 Sonnet (2025-05-22)",
-      "resolved": 72.4
-    },
-    {
-      "model": "OpenHands + GPT-5",
-      "resolved": 71.8,
-      "org": "OpenHands"
-    },
-    {
-      "model": "GPT 5.2 (2025-12-11) (high)",
-      "resolved": 71.8,
-      "org": "OpenAI"
+      "resolved": 72.8
     }
   ],
   "bigCodeBench": [
@@ -1225,5 +1197,5 @@
     }
   ],
   "notable": "No significant changes",
-  "updatedAt": "2026-12-30T12:24:40.406Z"
+  "updatedAt": "2026-12-31T12:47:21.845Z"
 }
