@@ -1,0 +1,41 @@
+[
+  {
+    "date": "2027-01-01",
+    "timestamp": "2027-01-01T07:56:19.866Z",
+    "durationMs": 56872,
+    "sources": {
+      "rss": 25,
+      "search": 10,
+      "social": 0,
+      "horizon": 30,
+      "github": 29,
+      "reddit": 0,
+      "coStarred": 1
+    },
+    "dedup": {
+      "urlDropped": 8,
+      "titleDropped": 0
+    },
+    "scoring": {
+      "batches": 168,
+      "failed": 168,
+      "halveRetries": 81,
+      "keywordFallback": 87,
+      "hnWeighted": 0
+    },
+    "anchors": {
+      "loaded": 1,
+      "bands": [
+        "low"
+      ]
+    },
+    "output": {
+      "itemCount": 44,
+      "avgScore": 5,
+      "maxScore": 5,
+      "sectionCounts": {
+        "engineering": 44
+      }
+    }
+  }
+]
