@@ -119,27 +119,74 @@
       "score": 0,
       "scoreReason": "",
       "type": "github"
+    },
+    {
+      "repo": "NJannasch/unkernel-rs",
+      "url": "https://github.com/NJannasch/unkernel-rs",
+      "description": "Embeddable Linux micro-VM sandbox for AI agents, Python & Rust — zero Docker, zero KVM, zero root (Wasmtime + unkernel)",
+      "language": "Rust",
+      "stargazersCount": 58,
+      "starredBy": "simonw",
+      "starredAt": "2026-12-31T20:45:18Z",
+      "highlights": "",
+      "worthReading": "",
+      "topics": [
+        "agent-sandbox",
+        "ai-agents",
+        "cli",
+        "code-execution",
+        "copy-on-write",
+        "docker-alternative",
+        "linux",
+        "mcp",
+        "microvm",
+        "python",
+        "rust",
+        "sandbox",
+        "security",
+        "unkernel",
+        "wasmtime",
+        "webassembly"
+      ],
+      "tags": [],
+      "score": 0,
+      "scoreReason": "",
+      "type": "github"
+    },
+    {
+      "repo": "pithings/unkernel",
+      "url": "https://github.com/pithings/unkernel",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "language": "TypeScript",
+      "stargazersCount": 8143,
+      "starredBy": "simonw",
+      "starredAt": "2026-12-31T20:16:54Z",
+      "highlights": "",
+      "worthReading": "",
+      "topics": [],
+      "tags": [],
+      "score": 0,
+      "scoreReason": "",
+      "type": "github"
+    },
+    {
+      "repo": "exoharness/firecracker-macos",
+      "url": "https://github.com/exoharness/firecracker-macos",
+      "description": "Firecracker as a native macOS process on Apple Silicon, for development",
+      "language": "Rust",
+      "stargazersCount": 108,
+      "starredBy": "simonw",
+      "starredAt": "2027-01-01T01:34:52Z",
+      "highlights": "",
+      "worthReading": "",
+      "topics": [],
+      "tags": [],
+      "score": 0,
+      "scoreReason": "",
+      "type": "github"
     }
   ],
   "posts": [
-    {
-      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3nifqs3g22q",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q",
-      "author": {
-        "handle": "simonwillison.net",
-        "displayName": "Simon Willison",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
-      },
-      "content": "I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago! www.youtube.com/watch?v=_M0V...",
-      "createdAt": "2026-12-02T00:19:08.528Z",
-      "likeCount": 37,
-      "replyCount": 7,
-      "repostCount": 4,
-      "highlights": "",
-      "worthReading": "",
-      "tags": [],
-      "type": "bluesky"
-    },
     {
       "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3pzci2ri22t",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t",
@@ -765,6 +812,24 @@
       "likeCount": 129,
       "replyCount": 18,
       "repostCount": 5,
+      "highlights": "",
+      "worthReading": "",
+      "tags": [],
+      "type": "bluesky"
+    },
+    {
+      "uri": "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5zhpo46w22y",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5zhpo46w22y",
+      "author": {
+        "handle": "simonwillison.net",
+        "displayName": "Simon Willison",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiewl57f52tt6jrd7gtn75edweos7z6bjxsqhottxw4l7zme6o55ma"
+      },
+      "content": "I have found the true purpose for 3D printers: printing accessories for your New Year's Eve #lemonpigs",
+      "createdAt": "2027-01-01T05:29:07.630Z",
+      "likeCount": 132,
+      "replyCount": 6,
+      "repostCount": 14,
       "highlights": "",
       "worthReading": "",
       "tags": [],
@@ -1522,10 +1587,19 @@
       "highlights": "",
       "worthReading": "",
       "type": "blog"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-31T23:33:36+00:00",
+      "summary": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p> <p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI\" embarrassment</a> by renaming from SpaceXSI earlier this year - the name...",
+      "highlights": "",
+      "worthReading": "",
+      "type": "blog"
     }
   ],
   "dailyCounts": [
-    1,
     1,
     2,
     5,
@@ -1554,7 +1628,8 @@
     0,
     1,
     2,
-    0
+    2,
+    2
   ],
   "interestSummary": ""
 }
